@@ -1,0 +1,13 @@
+{
+  "name": "game-reviewer",
+  "displayName": "Game Reviewer",
+  "description": "Brutally honest, evidence-backed critical game reviews covering visuals, scale, physics, animation, pacing, puzzles, and story coherence.",
+  "version": "1.0.0",
+  "author": "<Your Name>",
+  "repository": "https://github.com/<your-github-user>/game-reviewer",
+  "suggestedPrompts": [
+    "Run a quick critical audit on this level",
+    "Do a full deep review of Chapter 1",
+    "What feels wrong or breaks immersion in this scene?"
+  ]
+}
