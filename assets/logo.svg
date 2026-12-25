@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Game Reviewer">
+  <!-- Rounded high-contrast badge with ~11% outer margin -->
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="#181B22" stroke="#E2E8F0" stroke-width="3"/>
+
+  <!-- Minimalist gamepad body -->
+  <path
+    d="M42 54 H74 C82 54 88 60 89 68 L91 81 C92 86 88 90 83 89 C79 88 76 84 73 80 H43 C40 84 37 88 33 89 C28 90 24 86 25 81 L27 68 C28 60 34 54 42 54 Z"
+    fill="#2D3340"
+    stroke="#F8FAFC"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- D-pad -->
+  <path d="M40 63 V75 M34 69 H46" stroke="#F8FAFC" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Face buttons -->
+  <circle cx="71" cy="65" r="2.6" fill="#F8FAFC"/>
+  <circle cx="77" cy="71" r="2.6" fill="#F59E0B"/>
+
+  <!-- Critical inspection lens + crosshair overlay -->
+  <circle cx="79" cy="49" r="17" fill="#181B22" fill-opacity="0.88" stroke="#F59E0B" stroke-width="4"/>
+  <line x1="91" y1="61" x2="101" y2="71" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M79 40 V45 M79 53 V58 M70 49 H75 M83 49 H88" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="79" cy="49" r="2" fill="#F59E0B"/>
+</svg>
